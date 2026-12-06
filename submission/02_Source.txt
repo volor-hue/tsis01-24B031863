@@ -1,2 +1,2 @@
-Repository: https://github.com/
-Vibe platform project: https://
+Repository: https://github.com/volor-hue/tsis01-24B031863
+Vibe platform project: not applicable (site generated with Grok Bot chat assistant; no shareable project URL)
