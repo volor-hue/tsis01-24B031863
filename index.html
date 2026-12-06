@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;700&family=Nunito:wght@400;600;700&display=swap">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="sections.css">
 </head>
 <body>
 <div class="scene" aria-hidden="true">
@@ -56,7 +57,7 @@
   <div>
     <p class="kicker" data-i18n="hello">Hello, I am</p>
     <h1>Nurbek Lashbayev</h1>
-    <p class="lead fadein" data-i18n="intro_text">I am 20 years old, a 3rd-year Information Systems student at KBTU in Almaty. I am interested in DevOps and Linux server administration.</p>
+    <p class="lead" data-i18n="intro_text">I am 20 years old, a 3rd-year Information Systems student at KBTU in Almaty. I am interested in DevOps and Linux server administration.</p>
   </div>
 </section>
 <section data-section="plans" class="card reveal">
@@ -75,6 +76,17 @@
     <li><b data-i18n="edu3_t">School No. 1 named after Abai, Taldykorgan</b><span data-i18n="edu3_d">Grades 1–4</span></li>
     <li><b data-i18n="edu4_t">EPAM — Software Development with GenAI</b><span data-i18n="edu4_d">Course I am taking now</span></li>
   </ul>
+  <!-- ===== 4) SCHOOL PATH (insert inside <section id="education" data-section="education">) ===== -->
+<div class="gx-wrap gx-path" aria-labelledby="gx-path-h">
+  <h3 class="gx-h" id="gx-path-h"><span class="gx-ic" aria-hidden="true">🛤️</span><span data-i18n="x_path_h">My path</span></h3>
+  <ol class="gx-road">
+    <li class="gx-stop gx-s1"><span class="gx-dot" aria-hidden="true">🏫</span><div class="gx-stopcard"><b data-i18n="x_s1_t">School No. 1 named after Abai, Taldykorgan</b><span data-i18n="x_s1_d">Grades 1–4</span></div></li>
+    <li class="gx-stop gx-s2"><span class="gx-dot" aria-hidden="true">🎒</span><div class="gx-stopcard"><b data-i18n="x_s2_t">Lyceum No. 20, Taldykorgan</b><span data-i18n="x_s2_d">Graduated in 2024</span></div></li>
+    <li class="gx-stop gx-s3"><span class="gx-dot" aria-hidden="true">🎓</span><div class="gx-stopcard"><b data-i18n="x_s3_t">KBTU — Information Systems</b><span data-i18n="x_s3_d">2024 – present, 3rd year</span></div></li>
+    <li class="gx-stop gx-s4"><span class="gx-dot" aria-hidden="true">🚀</span><div class="gx-stopcard"><b data-i18n="x_s4_t">EPAM — Software Development with GenAI</b><span data-i18n="x_s4_d">Tech Orda, 2026</span></div></li>
+  </ol>
+</div>
+
   <h3 class="ico" data-ic="🧭" data-i18n="work_h">Work</h3>
   <p data-i18n="work_t">Manager at Education Guide: I help school students apply to universities abroad and choose the right universities.</p>
 </section>
@@ -90,6 +102,48 @@
     <div><h3 class="ico" data-ic="📖" data-i18n="books_h">Favorite books</h3><p data-i18n="books">The Hobbit · 1984 · The Unknown Hitler</p></div>
     <div><h3 class="ico" data-ic="🎬" data-i18n="films_h">Favorite films</h3><p data-i18n="films">Avatar · Interstellar · Spider-Man</p></div>
   </div>
+<!-- ===== 2) FILM PLAYLIST ===== -->
+<div class="gx-wrap gx-films" aria-labelledby="gx-films-h">
+  <h3 class="gx-h" id="gx-films-h"><span class="gx-ic" aria-hidden="true">🎞️</span><span data-i18n="x_films_h">Film playlist</span></h3>
+  <div class="gx-player">
+    <div class="gx-player-top"><span class="gx-eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="gx-now" data-i18n="x_now">Now playing</span></div>
+    <ol class="gx-tracks">
+      <li class="gx-track gx-t-avatar" tabindex="0">
+        <span class="gx-num" aria-hidden="true">01</span>
+        <span class="gx-tile" aria-hidden="true"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="9" fill="#bff7ee"/><path d="M6 38c8-12 14-12 18-4 4-8 10-8 18 4z" fill="#2f8f83"/><circle cx="36" cy="12" r="3" fill="#e9ffd9"/></svg></span>
+        <span class="gx-meta"><b>Avatar</b><small>2009 · James Cameron</small></span>
+        <span class="gx-strip" aria-hidden="true"></span>
+      </li>
+      <li class="gx-track gx-t-inter" tabindex="0">
+        <span class="gx-num" aria-hidden="true">02</span>
+        <span class="gx-tile" aria-hidden="true"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="14" fill="#1b1f3b"/><ellipse cx="24" cy="24" rx="20" ry="6" fill="none" stroke="#f6c97a" stroke-width="2"/><circle cx="24" cy="24" r="6" fill="#f6c97a"/></svg></span>
+        <span class="gx-meta"><b>Interstellar</b><small>2014 · Christopher Nolan</small></span>
+        <span class="gx-strip" aria-hidden="true"></span>
+      </li>
+      <li class="gx-track gx-t-spider" tabindex="0">
+        <span class="gx-num" aria-hidden="true">03</span>
+        <span class="gx-tile" aria-hidden="true"><svg viewBox="0 0 48 48"><g stroke="#fff" stroke-width="1.5" fill="none"><path d="M24 4v40M4 24h40M9 9l30 30M39 9L9 39"/><circle cx="24" cy="24" r="6"/><circle cx="24" cy="24" r="13"/></g></svg></span>
+        <span class="gx-meta"><b>Spider-Man</b><small>2002 · Sam Raimi</small></span>
+        <span class="gx-strip" aria-hidden="true"></span>
+      </li>
+    </ol>
+  </div>
+</div>
+
+<!-- ===== 3) BOOKSHELF ===== -->
+<div class="gx-wrap gx-books" aria-labelledby="gx-books-h">
+  <h3 class="gx-h" id="gx-books-h"><span class="gx-ic" aria-hidden="true">📚</span><span data-i18n="x_books_h">My bookshelf</span></h3>
+  <div class="gx-shelf">
+    <div class="gx-bookrow">
+      <button type="button" class="gx-book gx-b1" aria-label="The Hobbit, J.R.R. Tolkien"><span class="gx-spine"><em>The Hobbit</em><small>J.R.R. Tolkien</small></span></button>
+      <button type="button" class="gx-book gx-b2" aria-label="1984, George Orwell"><span class="gx-spine"><em>1984</em><small>George Orwell</small></span></button>
+      <button type="button" class="gx-book gx-b3" aria-label="The Unknown Hitler" data-i18n-aria="x_b3_aria"><span class="gx-spine"><em data-i18n="x_b3_t">The Unknown Hitler</em></span></button>
+      <span class="gx-plant" aria-hidden="true">🌿</span>
+    </div>
+    <div class="gx-plank" aria-hidden="true"></div>
+  </div>
+</div>
+
 </section>
 <section id="projects" data-section="projects" class="card reveal">
   <h2 class="ico" data-ic="🗂️" data-i18n="proj_h">Projects</h2>
@@ -119,6 +173,9 @@
 <div class="stars" aria-hidden="true"></div>
 <footer data-i18n="footer">© 2026 Nurbek Lashbayev · Original CSS/SVG art and Web Audio music</footer>
 <script src="i18n.js"></script>
+<script src="i18n_additions.js"></script>
+<script>["en","ru","kk"].forEach(function(l){Object.assign(window.I18N[l],window.GX_I18N[l]);});</script>
 <script src="app.js"></script>
+<script src="sections.js" defer></script>
 </body>
 </html>
