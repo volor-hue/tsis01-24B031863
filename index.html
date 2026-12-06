@@ -10,16 +10,34 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="sky" aria-hidden="true">
-  <div class="sun"></div>
-  <div class="cloud c1"></div><div class="cloud c2"></div><div class="cloud c3"></div><div class="cloud c4"></div>
-  <svg class="hills" viewBox="0 0 1440 260" preserveAspectRatio="none"><path d="M0 170 C220 90 380 120 560 150 C760 185 900 80 1100 110 C1260 135 1360 160 1440 140 L1440 260 L0 260Z" fill="#9cc98a"/><path d="M0 210 C200 160 420 200 640 190 C860 180 1000 150 1200 180 C1320 198 1400 205 1440 200 L1440 260 L0 260Z" fill="#6fa36a"/></svg>
+<div class="scene" aria-hidden="true">
+  <div class="glow"></div><div class="sun"></div>
+  <div class="clouds l1" data-depth="0.15"><i></i><i></i><i></i></div>
+  <div class="clouds l2" data-depth="0.3"><i></i><i></i><i></i></div>
+  <div class="clouds l3" data-depth="0.5"><i></i><i></i></div>
+  <svg class="land" viewBox="0 0 1440 520" preserveAspectRatio="xMidYMax slice">
+    <defs>
+      <linearGradient id="mtn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7d9cc4"/><stop offset="1" stop-color="#a9c0dc"/></linearGradient>
+      <linearGradient id="h1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a8d08d"/><stop offset="1" stop-color="#7fb36f"/></linearGradient>
+      <linearGradient id="h2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#78ac62"/><stop offset="1" stop-color="#4f8a4c"/></linearGradient>
+      <linearGradient id="h3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4f8a4c"/><stop offset="1" stop-color="#2f6440"/></linearGradient>
+    </defs>
+    <g class="pl" data-depth="0.08"><path d="M0 300 L140 190 L230 250 L360 120 L470 230 L560 180 L700 60 L820 200 L930 150 L1060 240 L1180 110 L1300 220 L1440 160 L1440 520 L0 520Z" fill="url(#mtn)" opacity=".85"/>
+      <path d="M330 148 L360 120 L392 150 L372 145 L360 156 L346 146Z M670 92 L700 60 L734 96 L712 90 L700 104 L686 92Z M1150 140 L1180 110 L1212 144 L1192 138 L1180 150 L1166 140Z" fill="#fff" opacity=".9"/></g>
+    <g class="pl" data-depth="0.16"><path d="M0 360 C200 280 380 320 560 340 C760 365 900 270 1100 300 C1260 322 1360 340 1440 320 L1440 520 L0 520Z" fill="url(#h1)"/></g>
+    <g class="pl" data-depth="0.26"><path d="M0 410 C220 350 420 400 640 390 C860 380 1000 340 1200 370 C1320 388 1400 400 1440 395 L1440 520 L0 520Z" fill="url(#h2)"/>
+      <g transform="translate(1040 318)"><rect x="0" y="22" width="54" height="34" fill="#f4e2c4"/><path d="M-8 24 L27 -4 L62 24Z" fill="#c0573f"/><rect x="34" y="-2" width="8" height="16" fill="#8b5a3c"/><rect x="8" y="32" width="12" height="12" fill="#ffd98a"/><rect x="31" y="36" width="12" height="20" fill="#8b5a3c"/></g>
+      <g transform="translate(1135 300)"><rect x="-4" y="30" width="8" height="46" fill="#5b3b28"/><circle cx="0" cy="18" r="30" fill="#3f7a45"/><circle cx="-20" cy="34" r="20" fill="#4d8c50"/><circle cx="20" cy="32" r="22" fill="#4d8c50"/></g></g>
+    <g class="pl" data-depth="0.4"><path d="M0 470 C240 420 480 460 760 450 C1000 442 1200 420 1440 448 L1440 520 L0 520Z" fill="url(#h3)"/></g>
+  </svg>
 </div>
+<canvas id="fx" aria-hidden="true"></canvas>
+<button class="music" id="music" aria-pressed="false"><span class="note" aria-hidden="true">♪</span><span class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="sr" data-i18n="music_off">Mute music</span></button>
 <header class="topbar">
   <a class="brand" href="#intro">Nurbek<span>.</span></a>
   <button class="menu-btn" data-testid="menu" aria-expanded="false" aria-controls="nav" data-i18n-aria="menu">☰</button>
   <nav id="nav" class="nav">
-    <a href="#intro" data-i18n="nav_home">Home</a>
+    <a href="#intro" class="active" data-i18n="nav_home">Home</a>
     <a href="#education" data-i18n="nav_edu">Education</a>
     <a href="#skills" data-i18n="nav_skills">Skills</a>
     <a href="#activities" data-i18n="nav_hobbies">Hobbies</a>
@@ -38,12 +56,11 @@
   <div>
     <p class="kicker" data-i18n="hello">Hello, I am</p>
     <h1>Nurbek Lashbayev</h1>
-    <p class="lead" data-i18n="intro_text">I am 20 years old, a 3rd-year Information Systems student at KBTU in Almaty. I am interested in DevOps and Linux server administration.</p>
-    <button class="music" id="music" aria-pressed="false"><span aria-hidden="true">♪</span> <span data-i18n="music_on">Play calm music</span></button>
+    <p class="lead fadein" data-i18n="intro_text">I am 20 years old, a 3rd-year Information Systems student at KBTU in Almaty. I am interested in DevOps and Linux server administration.</p>
   </div>
 </section>
 <section data-section="plans" class="card reveal">
-  <h2 data-i18n="plans_h">Plans</h2>
+  <h2 class="ico" data-ic="🌱" data-i18n="plans_h">Plans</h2>
   <ul>
     <li data-i18n="plan1">Find a DevOps internship for the summer.</li>
     <li data-i18n="plan2">In the long term, become a strong software engineer at a big tech company.</li>
@@ -51,31 +68,31 @@
   </ul>
 </section>
 <section id="education" data-section="education" class="card reveal">
-  <h2 data-i18n="edu_h">Education</h2>
+  <h2 class="ico" data-ic="📚" data-i18n="edu_h">Education</h2>
   <ul class="timeline">
     <li><b data-i18n="edu1_t">KBTU — Information Systems</b><span data-i18n="edu1_d">Kazakh-British Technical University, Almaty, 3rd year (now)</span></li>
     <li><b data-i18n="edu2_t">Lyceum No. 20, Taldykorgan</b><span data-i18n="edu2_d">Secondary education</span></li>
     <li><b data-i18n="edu3_t">School No. 1 named after Abai, Taldykorgan</b><span data-i18n="edu3_d">Grades 1–4</span></li>
     <li><b data-i18n="edu4_t">EPAM — Software Development with GenAI</b><span data-i18n="edu4_d">Course I am taking now</span></li>
   </ul>
-  <h3 data-i18n="work_h">Work</h3>
+  <h3 class="ico" data-ic="🧭" data-i18n="work_h">Work</h3>
   <p data-i18n="work_t">Manager at Education Guide: I help school students apply to universities abroad and choose the right universities.</p>
 </section>
 <section id="skills" data-section="subjects" class="card reveal">
-  <h2 data-i18n="skills_h">Subjects &amp; Skills</h2>
+  <h2 class="ico" data-ic="🛠️" data-i18n="skills_h">Subjects &amp; Skills</h2>
   <p data-i18n="subj_t">Courses at KBTU: Software Engineering (AI-driven practice), Basics of Information Systems, Fundamentals of Business in Information Systems, DevOps assignments.</p>
   <ul class="chips"><li>Git</li><li>Linux</li><li>Docker</li><li>systemd</li><li>PostgreSQL</li><li>GitLab CI/CD</li><li>Python</li><li>FastAPI</li><li>SQLite</li><li>React</li><li>TypeScript</li></ul>
 </section>
 <section id="activities" data-section="activities" class="card reveal">
-  <h2 data-i18n="hob_h">Hobbies</h2>
+  <h2 class="ico" data-ic="⛰️" data-i18n="hob_h">Hobbies</h2>
   <ul class="chips"><li data-i18n="hob1">Football</li><li data-i18n="hob2">Table tennis</li><li data-i18n="hob3">Hiking in the mountains</li><li data-i18n="hob4">Learning German</li></ul>
   <div class="two">
-    <div><h3 data-i18n="books_h">Favorite books</h3><p data-i18n="books">The Hobbit · 1984 · The Unknown Hitler</p></div>
-    <div><h3 data-i18n="films_h">Favorite films</h3><p data-i18n="films">Avatar · Interstellar · Spider-Man</p></div>
+    <div><h3 class="ico" data-ic="📖" data-i18n="books_h">Favorite books</h3><p data-i18n="books">The Hobbit · 1984 · The Unknown Hitler</p></div>
+    <div><h3 class="ico" data-ic="🎬" data-i18n="films_h">Favorite films</h3><p data-i18n="films">Avatar · Interstellar · Spider-Man</p></div>
   </div>
 </section>
 <section id="projects" data-section="projects" class="card reveal">
-  <h2 data-i18n="proj_h">Projects</h2>
+  <h2 class="ico" data-ic="🗂️" data-i18n="proj_h">Projects</h2>
   <div class="grid">
     <article><h3>smart-campus-p13</h3><p data-i18n="p13">Smart Campus Room Availability Checker (React + TypeScript) — team workflow practice with issues, pull request and code review.</p><a href="https://github.com/volor-hue/smart-campus-p13">GitHub</a></article>
     <article><h3>smart-campus-p12</h3><p data-i18n="p12">Code-based vs low-code Smart Campus Room Availability Checker.</p><a href="https://github.com/volor-hue/smart-campus-p12">GitHub</a></article>
@@ -86,7 +103,7 @@
   </div>
 </section>
 <section id="contact" data-section="contact" class="card reveal">
-  <h2 data-i18n="contact_h">Contact</h2>
+  <h2 class="ico" data-ic="✉️" data-i18n="contact_h">Contact</h2>
   <ul class="contacts">
     <li>GitHub: <a href="https://github.com/volor-hue">github.com/volor-hue</a></li>
     <li>GitLab: <a href="https://gitlab.com/nurbeklashbaevaz">gitlab.com/nurbeklashbaevaz</a></li>
@@ -95,10 +112,11 @@
   </ul>
 </section>
 <section data-section="privacy" class="card reveal small">
-  <h2 data-i18n="priv_h">Privacy</h2>
+  <h2 class="ico" data-ic="🔒" data-i18n="priv_h">Privacy</h2>
   <p data-i18n="priv_t">This site does not publish my phone number, home address or grades. It has no login, cookies or trackers; only the chosen language is stored in your browser.</p>
 </section>
 </main>
+<div class="stars" aria-hidden="true"></div>
 <footer data-i18n="footer">© 2026 Nurbek Lashbayev · Original CSS/SVG art and Web Audio music</footer>
 <script src="i18n.js"></script>
 <script src="app.js"></script>
