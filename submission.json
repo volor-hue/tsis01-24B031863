@@ -4,7 +4,7 @@
   "group": "Thu, 14 - 17",
   "site_url": "https://volor-hue.github.io/tsis01-24B031863/",
   "repo_url": "https://github.com/volor-hue/tsis01-24B031863",
-  "release_tag": "v1.0",
+  "release_tag": "v1.1",
   "vibe_platform": "Grok Bot",
   "vibe_project_url": "",
   "languages": [
@@ -16,9 +16,10 @@
   "known_limitations": [
     "Hosted on GitHub Pages; InfinityFree deployment was not done before the deadline.",
     "Manual testing by another person was not done before the deadline.",
-    "The hero image is an original SVG illustration; the student's photo is not included in v1.0.",
-    "Music is a simple Web Audio loop and starts only after the user presses the button (browser autoplay rules).",
+    "The hero image is an original SVG illustration; the student's photo is not included (files were not available on the build machine).",
+    "Music is a simple Web Audio loop and starts only after the user presses the button (browser autoplay rules). The music toggle was not listened to in automated tests.",
     "No teacher checkpoints were recorded.",
-    "Report PDF, AI evidence PDF and presentation may be incomplete because of the deadline."
+    "Lighthouse and a full keyboard-accessibility pass were not run.",
+    "A curl request to the same host over HTTP returned 500; the published URL is HTTPS only."
   ]
 }

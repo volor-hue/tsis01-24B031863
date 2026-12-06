@@ -1,4 +1,4 @@
 URL: https://volor-hue.github.io/tsis01-24B031863/
-Commit: v1.0
+Commit: v1.1
 Test credentials: not required (no login)
-Known limitations: hosted on GitHub Pages (InfinityFree pending); no personal photo in v1.0; manual test by another person not yet done.
+Known limitations: hosted on GitHub Pages (InfinityFree pending); no personal photo in this release; manual test by another person not yet done; music toggle not listened to in automated tests.

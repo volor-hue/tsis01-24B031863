@@ -6,7 +6,7 @@ Nurbek Lashbayev, 24B031863, KBTU Information Systems (3rd year). Group: Thu, 14
 ## Links
 - Live site (GitHub Pages): https://volor-hue.github.io/tsis01-24B031863/
 - Repository: https://github.com/volor-hue/tsis01-24B031863
-- Release tag: v1.0
+- Release tag: v1.1
 
 ## Scope
 A static, trilingual (Kazakh / Russian / English) one-page personal website in a calm, hand-painted-anime-inspired style (original CSS/SVG art: sky gradient, drifting clouds, green hills). Sections: intro, plans, education, subjects/skills, hobbies (activities), projects, contact, privacy. Optional calm ambient music generated in the browser with the Web Audio API (off by default). No login, no backend, no cookies or trackers; only the chosen language is saved in localStorage.
