@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nurbek Lashbayev — Personal Website</title>
+<meta name="description" content="Personal website of Nurbek Lashbayev, Information Systems student at KBTU">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;700&family=Nunito:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="sky" aria-hidden="true">
+  <div class="sun"></div>
+  <div class="cloud c1"></div><div class="cloud c2"></div><div class="cloud c3"></div><div class="cloud c4"></div>
+  <svg class="hills" viewBox="0 0 1440 260" preserveAspectRatio="none"><path d="M0 170 C220 90 380 120 560 150 C760 185 900 80 1100 110 C1260 135 1360 160 1440 140 L1440 260 L0 260Z" fill="#9cc98a"/><path d="M0 210 C200 160 420 200 640 190 C860 180 1000 150 1200 180 C1320 198 1400 205 1440 200 L1440 260 L0 260Z" fill="#6fa36a"/></svg>
+</div>
+<header class="topbar">
+  <a class="brand" href="#intro">Nurbek<span>.</span></a>
+  <button class="menu-btn" data-testid="menu" aria-expanded="false" aria-controls="nav" data-i18n-aria="menu">☰</button>
+  <nav id="nav" class="nav">
+    <a href="#intro" data-i18n="nav_home">Home</a>
+    <a href="#education" data-i18n="nav_edu">Education</a>
+    <a href="#skills" data-i18n="nav_skills">Skills</a>
+    <a href="#activities" data-i18n="nav_hobbies">Hobbies</a>
+    <a href="#projects" data-i18n="nav_projects">Projects</a>
+    <a href="#contact" data-i18n="nav_contact">Contact</a>
+  </nav>
+  <div class="langs" role="group" aria-label="Language">
+    <button data-testid="lang-kk" data-lang="kk">KK</button>
+    <button data-testid="lang-ru" data-lang="ru">RU</button>
+    <button data-testid="lang-en" data-lang="en">EN</button>
+  </div>
+</header>
+<main>
+<section id="intro" data-section="intro" class="hero reveal">
+  <svg class="avatar" viewBox="0 0 200 200" role="img" aria-label="Illustrated avatar: a student under a big tree on a green hill" data-i18n-alt="avatar_alt"><circle cx="100" cy="100" r="98" fill="#fdf3dc"/><circle cx="100" cy="70" r="58" fill="#5f9b5a"/><circle cx="62" cy="84" r="34" fill="#78b36b"/><circle cx="140" cy="82" r="36" fill="#78b36b"/><rect x="92" y="100" width="16" height="50" rx="4" fill="#7a5233"/><path d="M8 150 C60 130 140 130 192 150 L192 175 A98 98 0 0 1 8 175Z" fill="#9cc98a"/><circle cx="132" cy="136" r="7" fill="#3b2f2a"/><rect x="127" y="143" width="10" height="16" rx="3" fill="#c0483a"/></svg>
+  <div>
+    <p class="kicker" data-i18n="hello">Hello, I am</p>
+    <h1>Nurbek Lashbayev</h1>
+    <p class="lead" data-i18n="intro_text">I am 20 years old, a 3rd-year Information Systems student at KBTU in Almaty. I am interested in DevOps and Linux server administration.</p>
+    <button class="music" id="music" aria-pressed="false"><span aria-hidden="true">♪</span> <span data-i18n="music_on">Play calm music</span></button>
+  </div>
+</section>
+<section data-section="plans" class="card reveal">
+  <h2 data-i18n="plans_h">Plans</h2>
+  <ul>
+    <li data-i18n="plan1">Find a DevOps internship for the summer.</li>
+    <li data-i18n="plan2">In the long term, become a strong software engineer at a big tech company.</li>
+    <li data-i18n="plan3">Write a research paper.</li>
+  </ul>
+</section>
+<section id="education" data-section="education" class="card reveal">
+  <h2 data-i18n="edu_h">Education</h2>
+  <ul class="timeline">
+    <li><b data-i18n="edu1_t">KBTU — Information Systems</b><span data-i18n="edu1_d">Kazakh-British Technical University, Almaty, 3rd year (now)</span></li>
+    <li><b data-i18n="edu2_t">Lyceum No. 20, Taldykorgan</b><span data-i18n="edu2_d">Secondary education</span></li>
+    <li><b data-i18n="edu3_t">School No. 1 named after Abai, Taldykorgan</b><span data-i18n="edu3_d">Grades 1–4</span></li>
+    <li><b data-i18n="edu4_t">EPAM — Software Development with GenAI</b><span data-i18n="edu4_d">Course I am taking now</span></li>
+  </ul>
+  <h3 data-i18n="work_h">Work</h3>
+  <p data-i18n="work_t">Manager at Education Guide: I help school students apply to universities abroad and choose the right universities.</p>
+</section>
+<section id="skills" data-section="subjects" class="card reveal">
+  <h2 data-i18n="skills_h">Subjects &amp; Skills</h2>
+  <p data-i18n="subj_t">Courses at KBTU: Software Engineering (AI-driven practice), Basics of Information Systems, Fundamentals of Business in Information Systems, DevOps assignments.</p>
+  <ul class="chips"><li>Git</li><li>Linux</li><li>Docker</li><li>systemd</li><li>PostgreSQL</li><li>GitLab CI/CD</li><li>Python</li><li>FastAPI</li><li>SQLite</li><li>React</li><li>TypeScript</li></ul>
+</section>
+<section id="activities" data-section="activities" class="card reveal">
+  <h2 data-i18n="hob_h">Hobbies</h2>
+  <ul class="chips"><li data-i18n="hob1">Football</li><li data-i18n="hob2">Table tennis</li><li data-i18n="hob3">Hiking in the mountains</li><li data-i18n="hob4">Learning German</li></ul>
+  <div class="two">
+    <div><h3 data-i18n="books_h">Favorite books</h3><p data-i18n="books">The Hobbit · 1984 · The Unknown Hitler</p></div>
+    <div><h3 data-i18n="films_h">Favorite films</h3><p data-i18n="films">Avatar · Interstellar · Spider-Man</p></div>
+  </div>
+</section>
+<section id="projects" data-section="projects" class="card reveal">
+  <h2 data-i18n="proj_h">Projects</h2>
+  <div class="grid">
+    <article><h3>smart-campus-p13</h3><p data-i18n="p13">Smart Campus Room Availability Checker (React + TypeScript) — team workflow practice with issues, pull request and code review.</p><a href="https://github.com/volor-hue/smart-campus-p13">GitHub</a></article>
+    <article><h3>smart-campus-p12</h3><p data-i18n="p12">Code-based vs low-code Smart Campus Room Availability Checker.</p><a href="https://github.com/volor-hue/smart-campus-p12">GitHub</a></article>
+    <article><h3>TulparCredit</h3><p data-i18n="pbis">Microfinance information system prototype for managing loan applications and repayments (Basics of Information Systems team project).</p><a href="https://github.com/volor-hue/BIS-Fall-2026-project">GitHub</a></article>
+    <article><h3>expense-tracker</h3><p data-i18n="pexp">Small offline CLI expense tracker: categories, monthly summaries, budgets and reports.</p><a href="https://github.com/volor-hue/swe-tracker">GitHub</a></article>
+    <article><h3>AI Detective</h3><p data-i18n="pai">Command-line detective game in Python (OOP); an LLM via OpenRouter writes the suspects' answers.</p><a href="https://github.com/volor-hue/AI_detective">GitHub</a></article>
+    <article><h3>assignment01 (GitLab)</h3><p data-i18n="pgl">DevOps assignments: a PostgreSQL Docker container managed with systemd (lifecycle, recovery, health checks, logs).</p><a href="https://gitlab.com/nurbeklashbaevaz/assignment01">GitLab</a></article>
+  </div>
+</section>
+<section id="contact" data-section="contact" class="card reveal">
+  <h2 data-i18n="contact_h">Contact</h2>
+  <ul class="contacts">
+    <li>GitHub: <a href="https://github.com/volor-hue">github.com/volor-hue</a></li>
+    <li>GitLab: <a href="https://gitlab.com/nurbeklashbaevaz">gitlab.com/nurbeklashbaevaz</a></li>
+    <li>Email: <a href="mailto:nurbeklashbaevaz@gmail.com">nurbeklashbaevaz@gmail.com</a></li>
+    <li>KBTU: <a href="mailto:n_lashbayev@kbtu.kz">n_lashbayev@kbtu.kz</a></li>
+  </ul>
+</section>
+<section data-section="privacy" class="card reveal small">
+  <h2 data-i18n="priv_h">Privacy</h2>
+  <p data-i18n="priv_t">This site does not publish my phone number, home address or grades. It has no login, cookies or trackers; only the chosen language is stored in your browser.</p>
+</section>
+</main>
+<footer data-i18n="footer">© 2026 Nurbek Lashbayev · Original CSS/SVG art and Web Audio music</footer>
+<script src="i18n.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
