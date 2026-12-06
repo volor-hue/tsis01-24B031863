@@ -8,3 +8,5 @@
 | Text content | Written for this site | Nurbek Lashbayev | All rights reserved |
 
 No Studio Ghibli or other third-party images, characters or audio are used; the style is only an inspiration. No personal photos are included in v1.0.
+
+- src/img/portrait.jpg: own photo of Nurbek Lashbayev, owner Nurbek Lashbayev, published with his consent.
