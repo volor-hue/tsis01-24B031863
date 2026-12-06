@@ -1,1 +1,33 @@
 id,type,parent,text,priority,iteration
+FR-01,FR,,The site shows a Home section with name photo and a short introduction (3rd-year IS student at KBTU; DevOps and Linux interests; goals),Must,1
+FR-02,FR,,The site shows an Education section (KBTU; Lyceum No. 20 Taldykorgan; School No. 1 named after Abai; EPAM Software development with GenAI),Must,1
+FR-03,FR,,The site shows a Skills section,Must,1
+FR-04,FR,,The site shows a Hobbies section (football; table tennis; hiking; German; favourite books and films),Must,1
+FR-05,FR,,The site shows a Projects section listing GitHub and GitLab projects with descriptions and links,Must,1
+FR-06,FR,,The site shows a Contact section with personal and university e-mail plus GitHub and GitLab links,Must,1
+FR-07,FR,,The user can switch the language between Kazakh Russian and English with buttons lang-kk lang-ru lang-en,Must,1
+FR-08,FR,,The selected language is stored in localStorage and restored on reload and html lang is updated,Must,1
+FR-09,FR,,The user can turn calm generated background music on and off; music is off by default,Should,1
+FR-10,FR,,The navigation menu scrolls to each section,Must,1
+FR-11,FR,,The site shows a short privacy note explaining what data is published,Should,2
+NFR-01,NFR,,Responsiveness: layout works from 375 px to 1920 px without horizontal scrolling,Must,1
+NFR-02,NFR,,Usability: every section is reachable from the menu in one click,Must,1
+NFR-03,NFR,,Accessibility: all images have alt text; buttons are keyboard focusable; text contrast is readable,Must,1
+NFR-04,NFR,,Privacy: no phone number home address grades or photos of other people are published,Must,1
+NFR-05,NFR,,Security: site served over HTTPS; no secrets in the repository; no user input is collected,Must,1
+NFR-06,NFR,,Performance: page loads in under 3 seconds on a normal connection; no heavy media files for music,Should,2
+NFR-07,NFR,,Maintainability: translations are kept in one JS dictionary and sections are reusable markup,Should,1
+US-01,US,FR-01,As a recruiter I want to see who Nurbek is on the first screen so that I can decide quickly if he fits a DevOps internship,Must,1
+AC-01,AC,US-01,Given the site is opened When the Home section loads Then the name photo and introduction are visible,Must,1
+US-02,US,FR-07,As a Kazakh- or Russian-speaking visitor I want to switch the language so that I can read in my language,Must,1
+AC-02,AC,US-02,Given the site is in English When I press lang-kk or lang-ru Then all section texts change to that language and html lang changes,Must,1
+US-03,US,FR-08,As a returning visitor I want my language choice remembered so that I do not switch again,Must,1
+AC-03,AC,US-03,Given I selected Russian When I reload the page Then the site opens in Russian,Must,1
+US-04,US,FR-05,As a developer I want to see project links so that I can open the code on GitHub or GitLab,Must,1
+AC-04,AC,US-04,Given the Projects section When I click a project link Then the repository opens on GitHub or GitLab,Must,1
+US-05,US,FR-06,As a teacher I want contact details so that I can reach the student,Must,1
+AC-05,AC,US-05,Given the Contact section When I click an e-mail link Then a mailto link with the correct address opens,Must,1
+US-06,US,FR-09,As a visitor I want to control the music so that it does not disturb me,Should,1
+AC-06,AC,US-06,Given the page has loaded When no button was pressed Then no music plays; When I press the music toggle Then music starts and pressing again stops it,Should,1
+US-07,US,NFR-01,As a mobile visitor I want the site to fit my screen so that I can read it on a phone,Must,1
+AC-07,AC,US-07,Given a 375 px wide viewport When I scroll the whole page Then there is no horizontal scrolling and the menu is usable,Must,1

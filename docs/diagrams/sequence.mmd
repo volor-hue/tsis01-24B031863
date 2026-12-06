@@ -1,0 +1,11 @@
+sequenceDiagram
+  actor U as Visitor
+  participant B as Language button
+  participant JS as i18n script
+  participant LS as localStorage
+  participant D as DOM
+  U->>B: click lang-ru
+  B->>JS: setLang("ru")
+  JS->>D: replace [data-i18n] texts, html lang="ru"
+  JS->>LS: setItem("lang","ru")
+  Note over JS,LS: on next load getItem("lang") restores ru
